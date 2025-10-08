@@ -1,2 +1,2 @@
-# my-new-project
+Eshal Websites
 Building AI course project
